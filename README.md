@@ -1,11 +1,20 @@
-This project is about predicting the chance of admission for graduate studies based on various parameters like GRE Score, TOEFL Score, University Rating, SOP, LOR, CGPA, and Research.
+# Graduate Admission Prediction
 
-The data was first explored and visualized to understand the relationships between different parameters.
+Estimates the chance of admission to graduate study from test scores, ratings and grades.
 
-Then, a linear regression model was trained using the training data.
+## How it works
 
-The performance of the model was evaluated using the test data.
+- Data: `Data/Admission_Predict.csv` (400 applicants)
+- Inputs: GRE, TOEFL, university rating, SOP, LOR, CGPA, research
+- Model: linear regression, saved as `linear_regression_model.pkl`
 
-The model's predictions were compared with the actual values using metrics like Mean Absolute Error, Mean Squared Error, and Root Mean Squared Error.
-The results were visualized using bar plots and scatter plots.
-This project provides a practical application of machine learning in the field of education and can be used to help students understand their chances of getting admitted to a particular university based on their profile.
+## Result
+
+Mean absolute error of about 0.05 (on a 0 to 1 scale) on a held-out 20% split.
+
+## Run it
+
+```bash
+pip install pandas numpy scikit-learn matplotlib seaborn jupyter
+jupyter notebook "Graduate Admission.ipynb"
+```
